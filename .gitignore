@@ -1,0 +1,14 @@
+node_modules/
+runtime/
+optional/*
+!optional/README.md
+*.zip
+*.exe
+*.dll
+*.pdb
+*.log
+.env
+.env.*
+reports/
+laptopcheck-report*
+coverage/
