@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BatteryReport xmlns="http://schemas.microsoft.com/battery/2012">
+ <SystemInformation><ComputerName>EXAMPLE_PRIVATE_DATA</ComputerName></SystemInformation>
+ <Batteries>
+  <Battery><BatteryName>BAT0</BatteryName><Manufacturer>Example</Manufacturer><SerialNumber>PRIVATE_SERIAL</SerialNumber><DesignCapacity>57000</DesignCapacity><FullChargeCapacity>45600</FullChargeCapacity><CycleCount>180</CycleCount></Battery>
+  <Battery><BatteryName>BAT1</BatteryName><DesignCapacity>4294967295</DesignCapacity><FullChargeCapacity>0</FullChargeCapacity><CycleCount></CycleCount></Battery>
+ </Batteries>
+ <UsageHistory><Entry>PRIVATE_USAGE</Entry></UsageHistory>
+</BatteryReport>
